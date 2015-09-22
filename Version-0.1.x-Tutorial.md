@@ -91,3 +91,7 @@ The following is a sample call. Do note, it is, again, required that you specify
             "!exit": sys.exit
         }
     )
+
+---
+
+*A full sample "game" can be found at [`/CactusReborn/vs_start.py`](https://github.com/ShearOfDoom/CactusReborn/blob/master/CactusReborn/vs_start.py).*
