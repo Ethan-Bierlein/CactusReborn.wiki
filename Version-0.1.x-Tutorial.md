@@ -76,7 +76,7 @@ Finally, once you've created a flowchart, and filled it with locations, the last
 - `flowchart` - The created flowchart for your game.
 - `case_sensitive` - Whether or not user input is lowered.
 - `error_message` - The error message to be displayed when the user enters invalid input.
-- `global_commands` - A dictionary of commands that reference functions. If the user enters any of these anywhere during the game, the corresponding function will be executed. *(Currently not implemented.)*
+- `global_commands` - A dictionary of commands that reference functions. If the user enters any of these anywhere during the game, the corresponding function will be executed.
 
 The following is a sample call. Do note, it is, again, required that you specify the parameter names, or this will not work.
 
